@@ -80,3 +80,6 @@ figcaption { margin-top: .55rem; color: #e8dfd8; font-size: .8125rem; }
   .button { margin-top: 1.15rem; }
   .footer-content { flex-direction: column; }
 }
+
+/* Regional service expansion */
+.brand-text{display:inline-flex;align-items:baseline;gap:.3rem;flex-wrap:wrap}.brand-text small{font-size:.72rem;font-weight:700}.provisional{font-size:.38em;vertical-align:middle;letter-spacing:0;white-space:nowrap}.services-lead{margin-top:.9rem;color:var(--muted)}.service-list{grid-template-columns:repeat(auto-fit,minmax(195px,1fr))}.service-list li{min-width:0}.inline-link{display:inline-block;margin-top:.85rem;color:var(--rust);font-weight:750;text-underline-offset:.2em}.footer-note{font-size:.8rem;color:#e8dfd8;margin-top:.7rem;max-width:28rem}
